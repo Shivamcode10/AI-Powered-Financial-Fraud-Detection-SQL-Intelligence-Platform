@@ -1,0 +1,12 @@
+{
+  "dashboard": "AI Financial Fraud Intelligence Dashboard",
+  "modules": [
+    "Fraud Detection",
+    "Risk Analysis",
+    "Transaction Analytics",
+    "High Risk Monitoring"
+  ],
+  "refresh_interval": "30 seconds",
+  "database": "MySQL",
+  "ai_engine": "Python ML"
+}
